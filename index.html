@@ -1,0 +1,585 @@
+Sohail-Portfolio/
+│
+├── index.html
+│
+└── assets/
+    ├── profile-photo.webp
+    ├── Sohail_Naseem_CV.docx
+    ├── ai-essentials-associate.pdf
+    └── ai-essentials-intermediate.pdf
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sohail Naseem - Computer Science Teacher, IT Educator and IT Professional.">
+<title>Sohail Naseem | Professional Portfolio</title>
+
+<style>
+:root {
+  --navy: #102747;
+  --blue: #245a91;
+  --light: #f4f7fb;
+  --text: #253449;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--light);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #a9d5ff;
+}
+
+.menu-btn {
+  display: none;
+  background: transparent;
+  border: 0;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.hero {
+  background: linear-gradient(120deg, #102747, #245a91);
+  color: white;
+  padding: 85px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  max-width: 650px;
+}
+
+.hero h1 {
+  font-size: clamp(35px, 5vw, 58px);
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero h2 {
+  font-size: 21px;
+  color: #c8e2ff;
+  margin-bottom: 16px;
+}
+
+.hero p {
+  color: #e2eaf5;
+  margin-bottom: 25px;
+}
+
+.profile {
+  width: 230px;
+  height: 285px;
+  object-fit: cover;
+  border: 5px solid white;
+  border-radius: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 11px 22px;
+  background: white;
+  color: var(--navy);
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 5px 5px 5px 0;
+}
+
+.btn:hover {
+  background: #dcecff;
+}
+
+.btn-blue {
+  background: var(--blue);
+  color: white;
+}
+
+section {
+  padding: 70px 9%;
+  scroll-margin-top: 75px;
+}
+
+section:nth-of-type(even) {
+  background: white;
+}
+
+.section-title {
+  color: var(--navy);
+  font-size: 30px;
+  margin-bottom: 25px;
+  border-bottom: 3px solid #d7e7f8;
+  display: inline-block;
+  padding-bottom: 8px;
+}
+
+.container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.about-text {
+  max-width: 850px;
+  font-size: 17px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  border: 1px solid #e1e8f0;
+  box-shadow: 0 5px 18px rgba(16,39,71,.05);
+}
+
+.card h3 {
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.card p {
+  margin-bottom: 8px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #e4effb;
+  color: #163d68;
+  padding: 10px 16px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin: 7px 0;
+}
+
+.certificate {
+  border-left: 4px solid var(--blue);
+}
+
+footer {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+  padding: 30px 10px;
+}
+
+footer a {
+  color: #c8e2ff;
+}
+
+.contact-links a {
+  color: var(--blue);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+@media(max-width: 760px) {
+  header {
+    padding: 16px 5%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    background: var(--navy);
+    padding: 20px;
+    flex-direction: column;
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 55px 7%;
+  }
+
+  .profile {
+    width: 190px;
+    height: 230px;
+  }
+
+  section {
+    padding: 50px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">SOHAIL NASEEM</div>
+
+  <button class="menu-btn" onclick="toggleMenu()"
+    aria-label="Toggle navigation">☰</button>
+
+  <nav id="navigation">
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#certificates">Certificates</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Sohail Naseem</h1>
+    <h2>Computer Science Teacher | IT Educator</h2>
+
+    <p>
+      Computer Science graduate and M.Phil. in Criminology
+      with two years of teaching experience and practical
+      IT support and administration skills.
+    </p>
+
+    <a class="btn" href="#contact">Contact Me</a>
+
+    <a class="btn btn-blue"
+       href="assets/Sohail_Naseem_CV.docx"
+       download>Download CV</a>
+  </div>
+
+  <img class="profile"
+       src="assets/profile-photo.webp"
+       alt="Sohail Naseem professional photograph">
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+<div class="container">
+  <h2 class="section-title">About Me</h2>
+
+  <p class="about-text">
+    I am a Computer Science and IT educator based in Sahiwal,
+    Pakistan. I hold a BS in Computer Science from Government
+    College University Faisalabad and have completed an
+    M.Phil. in Criminology from Allama Iqbal Open University.
+
+    <br><br>
+
+    I have two years of teaching experience at Quaid-e-Azam
+    College, Sahiwal. My professional interests include
+    Computer Science education, ICT, digital literacy,
+    computer lab support, IT administration and technology-based
+    learning.
+
+    <br><br>
+
+    I am interested in international opportunities in education,
+    information technology and digital skills training.
+  </p>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+<div class="container">
+<h2 class="section-title">Education</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>M.Phil. in Criminology</h3>
+<p>Allama Iqbal Open University (AIOU)</p>
+<p><strong>2025–2026 | Completed</strong></p>
+</div>
+
+<div class="card">
+<h3>BS Computer Science</h3>
+<p>Government College University Faisalabad</p>
+<p>2020–2024</p>
+<p><strong>CGPA: 3.14 / 4.00</strong></p>
+</div>
+
+<div class="card">
+<h3>Intermediate (ICS)</h3>
+<p>Jinnah College Sahiwal</p>
+<p>2019–2020</p>
+</div>
+
+<div class="card">
+<h3>Matriculation</h3>
+<p>Government High School Noor Shah</p>
+<p>2015–2017</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+<div class="container">
+<h2 class="section-title">Professional Experience</h2>
+
+<div class="card">
+<h3>Computer Science / IT Teacher</h3>
+<p><strong>Quaid-e-Azam College, Sahiwal</strong></p>
+<p>Two Years</p>
+
+<ul>
+<li>Delivered Computer Science and IT instruction.</li>
+<li>Explained technical concepts through lectures,
+demonstrations and practical exercises.</li>
+<li>Supported students with computer-based assignments
+and examination preparation.</li>
+<li>Used MS Office and digital tools for teaching.</li>
+<li>Provided computer lab and basic technical support.</li>
+<li>Encouraged practical problem-solving and digital skills.</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+<div class="container">
+<h2 class="section-title">Technical & Professional Skills</h2>
+
+<div class="skills">
+<span class="skill">Computer Science Teaching</span>
+<span class="skill">IT Administration</span>
+<span class="skill">MS Word</span>
+<span class="skill">MS Excel</span>
+<span class="skill">PowerPoint</span>
+<span class="skill">Digital Literacy</span>
+<span class="skill">Web Development Fundamentals</span>
+<span class="skill">Computer Hardware</span>
+<span class="skill">Troubleshooting</span>
+<span class="skill">Basic Networking</span>
+<span class="skill">Database Fundamentals</span>
+<span class="skill">Computer Graphics</span>
+<span class="skill">Office Management</span>
+<span class="skill">IT Support</span>
+<span class="skill">AI Essentials</span>
+</div>
+</div>
+</section>
+
+<!-- TEACHING AREAS -->
+<section id="teaching">
+<div class="container">
+<h2 class="section-title">Teaching Areas</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Computer Science</h3>
+<p>Computer fundamentals, programming fundamentals
+and database fundamentals.</p>
+</div>
+
+<div class="card">
+<h3>Information Technology</h3>
+<p>ICT, digital literacy, computer hardware
+and troubleshooting.</p>
+</div>
+
+<div class="card">
+<h3>Digital Skills</h3>
+<p>MS Office, office productivity tools,
+web development fundamentals and computer graphics.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates">
+<div class="container">
+<h2 class="section-title">Certifications & Training</h2>
+
+<div class="grid">
+
+<div class="card certificate">
+<h3>AI Essentials – Associate Level</h3>
+<p>InaraX</p>
+<p>Completed: 27 December 2026</p>
+<p>Credential: INX-AC8C-1A57-94E3</p>
+<a class="btn btn-blue"
+href="assets/ai-essentials-associate.pdf"
+target="_blank">View Certificate</a>
+</div>
+
+<div class="card certificate">
+<h3>AI Essentials – Intermediate Level</h3>
+<p>InaraX</p>
+<p>Completed: 27 December 2026</p>
+<p>Credential: INX-9054-7ECD-9864</p>
+<a class="btn btn-blue"
+href="assets/ai-essentials-intermediate.pdf"
+target="_blank">View Certificate</a>
+</div>
+
+<div class="card certificate">
+<h3>Web Development</h3>
+<p>Professional training</p>
+</div>
+
+<div class="card certificate">
+<h3>Office Management</h3>
+<p>Professional training</p>
+</div>
+
+<div class="card certificate">
+<h3>Computer Graphics</h3>
+<p>Professional training</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- STRENGTHS -->
+<section id="strengths">
+<div class="container">
+<h2 class="section-title">Professional Strengths</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Communication</h3>
+<p>Clear communication and student-focused teaching.</p>
+</div>
+
+<div class="card">
+<h3>Problem Solving</h3>
+<p>Practical problem-solving and technical troubleshooting.</p>
+</div>
+
+<div class="card">
+<h3>Learning & Development</h3>
+<p>Continuous learning and professional development.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<div class="container">
+<h2 class="section-title">Contact Me</h2>
+
+<div class="card contact-links">
+<p><strong>Name:</strong> Sohail Naseem</p>
+<p><strong>Location:</strong> Sahiwal, Punjab, Pakistan</p>
+
+<p><strong>Phone:</strong>
+<a href="tel:+923142014814">+92 314 2014814</a>
+</p>
+
+<p><strong>Email:</strong>
+<a href="mailto:maharsohailnaseem66@gmail.com">
+maharsohailnaseem66@gmail.com
+</a>
+</p>
+
+<p><strong>References:</strong> Available upon request.</p>
+
+<a class="btn btn-blue"
+href="mailto:maharsohailnaseem66@gmail.com">
+Send Email
+</a>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© <span id="year"></span> Sohail Naseem</p>
+<p>Computer Science Teacher | IT Educator</p>
+<p>Professional Portfolio</p>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navigation")
+    .classList.toggle("active");
+}
+
+document.querySelectorAll("#navigation a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("navigation")
+      .classList.remove("active");
+  });
+});
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
